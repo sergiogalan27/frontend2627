@@ -55,7 +55,19 @@ header>nav>ul {
 }
 
 .project{
-    flex-grow: 1;
+    /*flex-grow: 1;
     flex-basis: 0;
-    flex-shrink: 1;
+    flex-shrink: 1;*/
+    /*grow,shrink,basis*/
+    flex:1 1 0;
+}
+
+footer>a>img {
+    width: 100px;
+    height: 100px;
+
+}
+footer{
+    background-color: #0a74ff;
+    display: flex;
 }
